@@ -124,8 +124,8 @@ app.post("/api/save_booking", (req, resp) => {
             port: 587,
             secure: false,
             auth: {
-                user: "mycity01012024@gmail.com",
-                pass: "sywnhxhhcezzlmvj",
+                user: "shivu.sbr04@gmail.com",
+                pass: "elsstjzodlihdygp",
             },
         });
 
